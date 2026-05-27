@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #f4f7fb, #e9eef6);
+  min-height: 100vh;
+}
+
+/* Caja centrada */
+.center-box {
+  max-width: 600px;
+  margin: 80px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+.center-box.small {
+  max-width: 420px;
+}
+
+/* Encabezados */
+h1 {
+  margin: 0 0 20px;
+  letter-spacing: 2px;
+}
+h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Botones */
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  background: #ddd;
+  color: #111;
+}
+.btn:hover {
+  opacity: 0.9;
+}
+.btn-primary {
+  background: #007bff;
+  color: #fff;
+}
+.small {
+  padding: 6px 8px;
+  font-size: 13px;
+  margin-right: 6px;
+}
+.small.danger {
+  background: #ffbdbd;
+  border: none;
+}
+a.small {
+  background: #eee;
+  padding: 6px 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #111;
+}
+
+/* Alertas */
+.alert {
+  background: #e6fff0;
+  padding: 10px;
+  border-radius: 6px;
+  color: #064;
+  margin: 10px 0;
+}
+.alert.err {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 0.8rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+/* Header */
+header {
+  padding: 20px;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+.top-right {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+  font-size: 14px;
+}
+
+/* Contenedor */
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+.search {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.search input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Tabla */
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.items-table th, .items-table td {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  text-align: left;
+}
+.items-table th {
+  background: #007bff;
+  color: #fff;
+}
+.items-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.welcome-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(180deg, #f4f7fb, #e9eef6);
+  text-align: center;
+}
+
+.welcome-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 36px;
+  color: #0b74de;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.welcome-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.welcome-buttons .btn-primary {
+  background: rgb(11, 116, 222);
+  color: #fff;
+  padding: 14px 24px;
+  font-size: 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+
+.welcome-buttons .btn-primary:hover {
+  background: rgb(0, 98, 190);
+}
+/* Botones grandes y atractivos para login */
+.buttons .btn,
+.buttons .btn-primary {
+  padding: 16px 32px;              /* más grandes y rectangulares */
+  font-size: 18px;                 /* fuente más grande */
+  font-family: 'Montserrat', sans-serif; /* fuente llamativa */
+  border: none;                    /* sin borde */
+  border-radius: 8px;              /* esquinas suaves */
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* sombra ligera */
+  transition: background 0.3s ease;
+}
+
+/* Botón primario (azul RGB) */
+.btn-primary {
+  background: rgb(11, 116, 222);   /* azul RGB */
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: rgb(0, 98, 190);     /* azul más oscuro al pasar el mouse */
+}

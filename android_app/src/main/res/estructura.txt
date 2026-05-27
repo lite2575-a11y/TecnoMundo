@@ -1,0 +1,14 @@
+ESTRUCTURA DEL PROYECTO: D:\Blue_Dragon\Kin\projects\Ismael\tecnomundo\android_app\src\main\res
+===============================================================================================
+Filtros aplicados: .git, .idea, .next, .nuxt, .venv, .vscode, __pycache__, build, dist, env, migrations, node_modules, package-lock.json, venv, yarn.lock
+Modo: Carpetas y Archivos
+
+.
+├── drawable
+│   └── ic_launcher_foreground.xml
+├── generar_estructura.py
+├── mipmap-anydpi-v26
+│   ├── ic_launcher.xml
+│   └── ic_launcher_round.xml
+└── values
+    └── ic_launcher_background.xml

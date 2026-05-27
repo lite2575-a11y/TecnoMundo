@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Login - TecnoMundo</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- Fuente llamativa Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: linear-gradient(180deg, #f4f7fb, #e9eef6);
+      margin: 0;
+      padding: 0;
+    }
+
+    .center-box.small {
+      max-width: 420px;
+      margin: 80px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 28px;
+      color: #0b74de;
+      margin-bottom: 24px;
+      letter-spacing: 1px;
+    }
+
+    label {
+      display: block;
+      margin: 12px 0 6px;
+      font-weight: 600;
+      color: #333;
+      font-size: 16px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .buttons {
+      margin-top: 24px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn,
+    .btn-primary {
+      padding: 16px 32px;
+      font-size: 18px;
+      font-family: 'Montserrat', sans-serif;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: background 0.3s ease;
+    }
+
+    .btn-primary {
+      background: rgb(11, 116, 222);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: rgb(0, 98, 190);
+    }
+
+    .btn {
+      background: #ddd;
+      color: #111;
+    }
+
+    .btn:hover {
+      background: #ccc;
+    }
+
+    .alert.err {
+      background: #f8d7da;
+      color: #721c24;
+      padding: 0.8rem;
+      border-radius: 4px;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="center-box small">
+    <h2>Iniciar Sesión</h2>
+
+    {{with .Error}}<div class="alert err">{{.}}</div>{{end}}
+
+    <form method="POST" action="/login">
+      <label>Usuario</label>
+      <input type="text" name="username" required>
+
+      <label>Contraseña</label>
+      <input type="password" name="password" required>
+
+      <div class="buttons">
+        <button class="btn btn-primary" type="submit">Ingresar</button>
+        <a class="btn" href="/">Volver</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
